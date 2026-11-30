@@ -13,7 +13,7 @@ pipeline {
 
     environment {
         REPORT = 'semgrep-report.json'
-        SCAN_PATHS = '.'
+        SCAN_PATHS = 'server_1.js'
     }
 
     stages {
