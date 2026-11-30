@@ -3007,13 +3007,7 @@
     "errors": [],
     "paths": {
         "scanned": [
-            "(Rap Hip-Hop) Слава КПСС & ЗАМАЙ - ANTIHYPETRAIN - 2021, MP3, 320 kbps [rutracker-6099118].torrent",
-            "(Рэп, Хип-Хоп) ЗАМАЙ - Дискография (27 релизов) - 2009-2022, MP3, 320 kbps [rutracker-5932815].torrent",
-            ".DS_Store",
-            ".localized",
-            "XSS1.0/.DS_Store",
             "XSS1.0/.gitignore",
-            "XSS1.0/DOCS/.DS_Store",
             "XSS1.0/DOCS/PRACTICE3.md",
             "XSS1.0/DOCS/practice1-full.txt",
             "XSS1.0/DOCS/practice1-qa.txt",
@@ -3038,9 +3032,7 @@
             "XSS1.0/scripts/practice2-payloads.js",
             "XSS1.0/scripts/practice3-payloads.js",
             "XSS1.0/server.js",
-            "invite.ics",
-            "server1.js",
-            "~$ЕДЕНИЕ Абдукаюмов.docx"
+            "server1.js"
         ]
     },
     "time": {

@@ -10,7 +10,7 @@ Static analysis of a Node.js application (`server_1.js`) using [Semgrep](https:/
   - `custom-prototype-pollution-loop` - unsanitized object merge loops (CWE-1321).
 - `Jenkinsfile` - Jenkins pipeline that runs Semgrep in a Docker container.
 - `test_results_1.json` - scan results from the initial run.
-- `test_results2.json` - scan results from the follow-up run.
+- `test_results_2.json` - scan results from the follow-up run.
 
 ## Running locally
 
@@ -36,7 +36,7 @@ The `Jenkinsfile` runs Semgrep in the `semgrep/semgrep` Docker image with both t
 | File | Description |
 |------|-------------|
 | `test_results_1.json` | Initial scan results |
-| `test_results2.json` | Follow-up scan results |
+| `test_results_2.json` | Follow-up scan results |
 
 ## Requirements
 
