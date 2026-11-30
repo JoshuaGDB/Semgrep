@@ -1,7 +1,7 @@
 pipeline {
     agent {
         docker {
-            image 'semgrep/semgrep:1.100.0'   // подставьте версию, которую используете
+            image 'semgrep/semgrep:1.100.0'  
             args '--entrypoint= -e HOME=/tmp -e SEMGREP_IN_DOCKER=0'
         }
     }
